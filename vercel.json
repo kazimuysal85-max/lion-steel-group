@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/screens/lion_steel_grup_ana_sayfa/code.html" }
+    { "source": "/", "destination": "/screens/ana-sayfa/AnaSayfa.html" }
   ]
 }
